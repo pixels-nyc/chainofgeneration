@@ -1,0 +1,54 @@
+{
+  "protocol": "CHAINOFGENERATION/1.0",
+  "repository": "pixels-nyc/chainofgeneration",
+  "license": "MIT",
+  "invariants": {
+    "aigenerated": true,
+    "provider_agnostic": true,
+    "tracked_variables": [
+      "humanintheloop"
+    ],
+    "human_identity_verification": false,
+    "llm_entity_separation": true
+  },
+  "entries": [
+    {
+      "seq": 1,
+      "timestamp_utc": "2026-12-14T23:45:53Z",
+      "aigenerated": true,
+      "humanintheloop": true,
+      "git_tree_sha": null,
+      "note": "Initial CHAINOFGENERATION/1.0 spec, JSON schema, and zero-dependency CLI",
+      "artifacts": [
+        {
+          "path": "LICENSE",
+          "sha256": "e99b0ab9c9419238e384f435ee8258a2f52f2c19f62e30b121be6ff2a44ea44b",
+          "bytes": 1067
+        },
+        {
+          "path": "README.md",
+          "sha256": "89ea0f9bf175834e14a281d5e082938e558ca8abea2c631a7450ff1c08a69ce8",
+          "bytes": 2357
+        },
+        {
+          "path": "SPEC.md",
+          "sha256": "3f0a54c17f2549833d55cee669a55a1e6ac3b158824a00371d2918dc1b1fefa1",
+          "bytes": 5350
+        },
+        {
+          "path": "cog.py",
+          "sha256": "a3cca4ddc1cafed06a71ad5680a3a14ca132c41fa3385b936bcedbe66fa506da",
+          "bytes": 16110
+        },
+        {
+          "path": "schema.json",
+          "sha256": "fb1931cb893a95d7dcc8ea89741d7885129bbe303fbaeceef4734a1e90780bd3",
+          "bytes": 3289
+        }
+      ],
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "entry_hash": "f58a60a157ddb7ca697578e92c038ca642b9f406879b1e7276e4f0880cfd491e"
+    }
+  ],
+  "head_hash": "f58a60a157ddb7ca697578e92c038ca642b9f406879b1e7276e4f0880cfd491e"
+}
